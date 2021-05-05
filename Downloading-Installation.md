@@ -5,7 +5,8 @@ Internet Required
 1. Download repository from GitHub
 
 2. Open terminal (command line prompt) 
-_- Ubuntu terminal for Windows/Azure _
+
+_ Ubuntu terminal for Windows/Azure _
 
 3. Follow instructions on “Installation” in the Readme section and install packages
 
