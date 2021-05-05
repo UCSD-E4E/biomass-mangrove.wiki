@@ -6,7 +6,7 @@ Internet Required
 
 2. Open terminal (command line prompt) 
 
-_ Ubuntu terminal for Windows/Azure _
+_Ubuntu terminal for Windows/Azure_
 
 3. Follow instructions on “Installation” in the Readme section and install packages
 
