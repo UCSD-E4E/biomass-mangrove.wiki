@@ -4,3 +4,5 @@ Prerequisites:
 Python, GIS, Anaconda, (Jupyter)
 
 Numpy, geopandas, rasterio
+
+[[images/biomass.png]]
