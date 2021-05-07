@@ -9,7 +9,9 @@ Internet Required
 
 _Ubuntu terminal for Windows/Azure_
 
-3. Follow instructions on “Installation” in the Readme section and install packages
+3. Follow instructions on “Installation” in the readme and install packages
+
+[[images/readme.png]]
 
 **Setting up the Notebook**
 4. Start conda environment
@@ -31,12 +33,18 @@ _jupyter notebook_
 
 * copy/paste one of the links that begin with “http://” into Google Chrome to open Jupyter Notebook (ctrl+shift+c to copy)
 
+[[images/azure.png]]
+
 
 6. Once in Jupyter Notebook, go to the “est_biomass” folder
+
+[[images/notebook.png]]
 
 7. Open “calculate_biomass_cleaned.ipynb”
 
 8. Select the “gis” kernel
+
+[[images/kernel.png]]
 
 9. Run through each cell block (shift+enter or ctrl+enter)
 
