@@ -9,7 +9,9 @@ Internet Required
 
 _Ubuntu terminal for Windows/Azure_
 
-3. Follow instructions on “Installation” in the Readme section and install packages
+3. Follow instructions on “Installation” in the readme and install packages
+
+[[images/readme.png]]
 
 **Setting up the Notebook**
 4. Start conda environment
