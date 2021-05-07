@@ -10,3 +10,5 @@
 
 Inputs = Tide Calibrated DEM + mangrove/non-mangrove labels ⇒ 
 Output: biomass raster
+
+[[images/biomass.png]]
