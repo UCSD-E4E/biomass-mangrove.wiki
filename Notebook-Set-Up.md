@@ -29,5 +29,28 @@ _jupyter notebook_
 
 * For Azure: use _jupyter notebook --allow-root --no-browser --port=8889_
 
+* copy/paste one of the links that begin with “http://” into Google Chrome to open Jupyter Notebook (ctrl+shift+c to copy)
+
+
+6. Once in Jupyter Notebook, go to the “est_biomass” folder
+
+7. Open “calculate_biomass_cleaned.ipynb”
+
+8. Select the “gis” kernel
+
+9. Run through each cell block (shift+enter or ctrl+enter)
+
+10. Enter input file paths
+
+* DEM raster (tide calibrated)
+* Mangrove/nonmangrove shapefile
+* Desired output path for biomass raster 
+
+11. Run final cell to implement script
+
+12. Put the final layer into QGIS to make sure it ran correctly 
+
+
+
 
 
